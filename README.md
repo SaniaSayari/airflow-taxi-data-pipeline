@@ -343,22 +343,22 @@ The following values were recorded during project execution:
   Valid records --- January 2025                                3,473,153
 
   Rejected records --- January                                      2,073
-  2025                           
+  2025
 
   January 2025 records after                                    3,473,153
-  reprocessing                   
+  reprocessing
 
   August 2026 records retained                                  3,293,516
-  after reprocessing January     
+  after reprocessing January
 
   Total records in Iceberg after                            **6,766,669**
-  both months were loaded        
+  both months were loaded
 
   Daily analytics rows ---                                             31
-  January 2025                   
+  January 2025
 
   Final January 2025 SQL query                              4.342 seconds
-  execution time                 
+  execution time
   -----------------------------------------------------------------------
 
 ### Sample daily analytics output
